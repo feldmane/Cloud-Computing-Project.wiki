@@ -29,6 +29,7 @@ Now that I have a working code base, my future plans are going to be changing th
     * How many queues (this is actually implemented with one priority queue, with each task having a priority)
     * The length of a time slice
     * How often tasks block themselves from running
+
 The next steps will be messing around with these parameters and trying to figure out numbers that make the simulations more realistic. 
 
 ### Evaluation plan
